@@ -1,0 +1,6 @@
+rag_env/
+vector_store/
+data/policies/
+__pycache__/
+*.pyc
+.DS_Store
